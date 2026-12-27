@@ -1,0 +1,8 @@
+node_modules/
+*.log
+*.bin
+*.7z
+*.apk
+.apk/
+tmp/
+.DS_Store

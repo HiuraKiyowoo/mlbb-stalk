@@ -1,0 +1,24 @@
+{
+  "name": "mlbb-stalk",
+  "version": "1.0.0",
+  "description": "Mobile Legends: Bang Bang profile/stats fetcher over the native login protocol (fixed for game version 2.2.38.1258.1)",
+  "type": "module",
+  "main": "./mlbb.mjs",
+  "exports": {
+    ".": "./mlbb.mjs"
+  },
+  "engines": {
+    "node": ">=22.15.0"
+  },
+  "scripts": {
+    "test": "node test.mjs"
+  },
+  "keywords": [
+    "mlbb",
+    "mobile-legends",
+    "stalk",
+    "sdp",
+    "protocol"
+  ],
+  "license": "MIT"
+}
